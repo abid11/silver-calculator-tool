@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+    --navy-950: #080E1A;
+    --navy-900: #0B1220;
+    --navy-850: #111A2C;
+    --navy-800: #162033;
+    --navy-700: #22304A;
+    --navy-600: #334666;
+
+    --silver-100: #F8FAFC;
+    --silver-200: #E2E8F0;
+    --silver-300: #CBD5E1;
+    --silver-400: #94A3B8;
+    --silver-500: #64748B;
+  }
+
+  html {
+    background-color: #0B1220;
+    color: #E2E8F0;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: #0B1220;
+    color: #E2E8F0;
+    letter-spacing: 0.005em;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Remove number input spinners on WebKit/Firefox for crisp metallic control styling */
+input[type='number']::-webkit-inner-spin-button,
+input[type='number']::-webkit-outer-spin-button {
+  opacity: 0.4;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

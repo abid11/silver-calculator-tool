@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Silver Calculator — Scrap &amp; Sterling Silver Value</title>
+    <meta
+      name="description"
+      content="Calculate scrap and sterling silver melt value instantly using grams, troy ounces, or tola. Enter your silver price per troy ounce for USD or PKR payout estimates."
+    />
+    <link rel="canonical" href="https://silver-calculator-tool.vercel.app/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Silver Calculator" />
+    <meta property="og:url" content="https://silver-calculator-tool.vercel.app/" />
+    <meta property="og:title" content="Silver Calculator — Scrap &amp; Sterling Silver Value" />
+    <meta
+      property="og:description"
+      content="Calculate scrap and sterling silver melt value instantly using grams, troy ounces, or tola. Enter your silver price per troy ounce for USD or PKR payout estimates."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Silver Calculator — Scrap &amp; Sterling Silver Value" />
+    <meta
+      name="twitter:description"
+      content="Calculate scrap and sterling silver melt value instantly using grams, troy ounces, or tola. Enter your silver price per troy ounce for USD or PKR payout estimates."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Silver Calculator — Scrap & Sterling Silver Value",
+        "url": "https://silver-calculator-tool.vercel.app/",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "All",
+        "description": "Client-side silver value calculator for scrap, sterling 925, fine 999, and coin silver 900 across grams, troy ounces, and tola in USD and PKR.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How is scrap silver melt value calculated?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Convert the item weight into grams, multiply by the purity decimal (for example, 0.925 for sterling silver), divide by 31.1034768 to find pure silver troy ounces, and multiply by the silver price per troy ounce you enter. Apply a scrap payout percentage (commonly 70% to 90%) to estimate what a dealer may offer."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How many grams are in 1 tola and 1 troy ounce of silver?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "One standard precious-metal troy ounce equals 31.1034768 grams, and one standard tola used in Pakistan and South Asia equals 11.6638 grams."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Silver Calculator use live market silver prices?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Silver Calculator runs entirely in your browser without external price APIs. You manually enter your current silver price per troy ounce and PKR-per-USD exchange rate so you always know which numbers are used."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between sterling 925 and fine 999 silver?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Fine 999 silver is 99.9% pure silver and is typically used in bullion bars and investment coins. Sterling 925 silver is 92.5% pure silver alloyed with 7.5% other metals (usually copper) to improve strength for jewelry and flatware."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why is scrap silver payout lower than melt value?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Local jewelers, pawn shops, and refineries pay a percentage of melt value to cover assay testing, refining costs, shipping, security, and operating margin. Comparing quotes from multiple buyers helps you secure a stronger payout percentage."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I estimate silver price per tola in PKR?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Switch the currency toggle to PKR, enter your current silver price per troy ounce in USD and your current PKR-per-USD exchange rate, select 1 tola as the weight, and choose your silver purity. The calculator displays the melt value and estimated scrap payout per tola automatically."
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-[#0B1220] text-[#E2E8F0] antialiased selection:bg-[#CBD5E1]/25 selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
