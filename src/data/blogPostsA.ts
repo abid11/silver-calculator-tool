@@ -7,7 +7,7 @@ export const BLOG_POSTS_A: BlogPost[] = [
     metaDescription:
       'Learn the exact formula to calculate scrap silver melt value and dealer payouts from weight, purity hallmarks, and price per troy ounce.',
     category: 'Scrap Valuation',
-    publishedDate: 'December 18, 2026',
+    publishedDate: 'December 22, 2026',
     readTime: '6 min read',
     excerpt:
       'A clear formula for turning raw gram, troy ounce, or tola weights into accurate pure silver melt values and realistic scrap offers.',
@@ -68,7 +68,7 @@ export const BLOG_POSTS_A: BlogPost[] = [
     metaDescription:
       'Complete guide to sterling silver 925: why jewelers use 92.5% silver, how to identify authentic 925 stamps, and how to price sterling items fairly.',
     category: 'Sterling Silver',
-    publishedDate: 'December 17, 2026',
+    publishedDate: 'December 22, 2026',
     readTime: '6 min read',
     excerpt:
       'Understand what 925 sterling silver actually contains, how to spot common plating traps, and why some sterling pieces sell above melt.',
@@ -122,7 +122,7 @@ export const BLOG_POSTS_A: BlogPost[] = [
     metaDescription:
       'Compare 999 fine silver bullion with 925 sterling silver jewelry across purity, hardness, tarnish resistance, resale spreads, and scrap payouts.',
     category: 'Purity Guide',
-    publishedDate: 'December 15, 2026',
+    publishedDate: 'December 23, 2026',
     readTime: '6 min read',
     excerpt:
       'Know when fine .999 bullion beats .925 sterling for investment, daily wear, refining spreads, and long-term resale value.',
@@ -174,7 +174,7 @@ export const BLOG_POSTS_A: BlogPost[] = [
     metaDescription:
       'Discover how to identify 900 coin silver in U.S. pre-1965 dimes, quarters, half dollars, and antique spoons, plus how to calculate pure silver weight.',
     category: 'Coin Silver',
-    publishedDate: 'December 14, 2026',
+    publishedDate: 'December 23, 2026',
     readTime: '6 min read',
     excerpt:
       'Learn exact coin silver specifications, why worn coins weigh slightly less, and how to separate junk silver melt from numismatic rarity.',
@@ -233,7 +233,7 @@ export const BLOG_POSTS_A: BlogPost[] = [
     metaDescription:
       'Understand how silver price per tola (11.6638g) in Pakistan relates to global troy ounce prices, PKR/USD exchange rates, purity, and local market spreads.',
     category: 'Pakistan & Tola',
-    publishedDate: 'December 12, 2026',
+    publishedDate: 'December 24, 2026',
     readTime: '6 min read',
     excerpt:
       'A straightforward conversion guide connecting international USD per troy ounce prices to PKR per tola (chandi) rates used by Pakistani jewelers.',

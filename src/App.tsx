@@ -83,9 +83,9 @@ function getSeoMeta(path: string): { title: string; description: string; canonic
   };
 }
 
-export default function App() {
+export default function App({ initialPath }: { initialPath?: string } = {}) {
   const [currentPath, setCurrentPath] = useState<string>(() =>
-    normalizePath(window.location.pathname)
+    normalizePath(initialPath ?? (typeof window !== 'undefined' ? window.location.pathname : '/'))
   );
 
   const navigate = useCallback((toPath: string) => {

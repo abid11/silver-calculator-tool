@@ -7,7 +7,7 @@ export const BLOG_POSTS_B: BlogPost[] = [
     metaDescription:
       'Get the highest legitimate payout for broken sterling jewelry, flatware, and coins with these 10 practical preparation and negotiation tips.',
     category: 'Selling Tips',
-    publishedDate: 'December 11, 2026',
+    publishedDate: 'December 25, 2026',
     readTime: '6 min read',
     excerpt:
       'Simple steps—sorting by hallmark, removing non-metal fillers, weighing in advance, and collecting three quotes—can raise your payout substantially.',
@@ -73,7 +73,7 @@ export const BLOG_POSTS_B: BlogPost[] = [
     metaDescription:
       'Learn typical dealer payout percentages for 999 bars, 900 coins, and 925 scrap jewelry, and understand the exact costs behind melt-to-payout spreads.',
     category: 'Dealer Payouts',
-    publishedDate: 'December 9, 2026',
+    publishedDate: 'December 25, 2026',
     readTime: '6 min read',
     excerpt:
       'Break down typical buyer margins across pawn shops, coin dealers, and refineries so you know immediately whether a silver offer is fair.',
@@ -132,7 +132,7 @@ export const BLOG_POSTS_B: BlogPost[] = [
     metaDescription:
       'Decode silver stamps including 999, 925, 958, 900, 800, Lion Passant, EPNS, and Weighted so you never misidentify real silver from plate.',
     category: 'Hallmarks',
-    publishedDate: 'December 7, 2026',
+    publishedDate: 'December 26, 2026',
     readTime: '6 min read',
     excerpt:
       'Learn where jewelers hide hallmarks, what numeric fineness codes mean worldwide, and which stamps warn of silver-plated base metals.',
@@ -197,7 +197,7 @@ export const BLOG_POSTS_B: BlogPost[] = [
     metaDescription:
       'Explore why brand-new sterling jewelry and bullion coins retail far above raw silver melt value, and what matters most when buying or selling.',
     category: 'Market Basics',
-    publishedDate: 'December 4, 2026',
+    publishedDate: 'December 27, 2026',
     readTime: '6 min read',
     excerpt:
       'Understand fabrication markups, designer branding, mint premiums, and realistic resale expectations across jewelry, flatware, and bullion.',
@@ -255,7 +255,7 @@ export const BLOG_POSTS_B: BlogPost[] = [
     metaDescription:
       'Exact conversion formulas between grams, troy ounces (31.1034768g), avoirdupois ounces, and tola (11.6638g) so you never miscalculate silver weight.',
     category: 'Conversions',
-    publishedDate: 'December 1, 2026',
+    publishedDate: 'December 28, 2026',
     readTime: '6 min read',
     excerpt:
       'Eliminate the most common precious-metal weighing errors with exact fixed conversion factors and quick worked examples.',
